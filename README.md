@@ -18,3 +18,11 @@ node tools/pack_singlefile.mjs
 - `src/engine/` 渲染、材质、运镜、物理（PhysicsLab / PhysicsGeometry）
 - `public/models/` 内置 GLB 模型；`public/assets/` 配乐与彩蛋图
 - `tools/` Blender 建模脚本与打包脚本
+
+## 许可
+- 源码、Blender 建模脚本及脚本生成的 GLB 模型按 [MIT](LICENSE) 许可授权。
+- 以下第三方素材**不在** MIT 许可范围内，版权归原作者所有，此处仅作演示引用：
+  - `public/assets/bgm.mp3` —— 背景音乐，提取自 Bilibili 视频（文件元数据含 "Packed by Bilibili XCoder"），原作者与出处待补充
+  - `public/assets/temple_snow_egg.jpg` —— 天坛落雪彩蛋图，来源待补充
+- 离线单文件 HTML 与提交 ZIP 内嵌了上述两个素材，同样受此限制；如需商用或再分发，请先自行替换这两个文件。
+- 相关素材的权利人如有异议，请提 issue，我们会及时移除。
