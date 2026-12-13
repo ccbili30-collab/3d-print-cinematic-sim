@@ -2,6 +2,8 @@
 
 Three.js + React + TypeScript 的 3D 打印延时摄影风格展示：逐层生长、4 种耗材、X 光透视、8 条运镜 + 手绘轨道、天坛落雪彩蛋、用户上传 3MF/STL/GLB/OBJ、刚体物理与脆弱处掰断。
 
+**在线演示：** https://ccbili30-collab.github.io/3d-print-cinematic-sim/ （由 `gh-pages` 分支托管的单文件构建）
+
 ## 开发
 ```bash
 npm install
